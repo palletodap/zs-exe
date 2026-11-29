@@ -3,6 +3,16 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.43.2
+
+Spillet skal opdateres; serveren kan (netværket er uændret, protokol 34).
+
+- Solens skygger glider igen jævnt hen over dagen i stedet for at hoppe et lille stykke ad gangen
+- Træf vises med det samme: sigtekornets kryds og lyden kommer, i samme øjeblik som blodet, i
+  stedet for at vente på serverens svar. Et skud i hovedet på en almindelig zombie (ikke Brute
+  eller Slagter) dræber med det samme, så den falder straks om. Serveren afgør stadig skaden;
+  godkender den ikke træffet, dukker zombien op igen
+
 ## 0.43.1
 
 Spillet, serveren og centralen kan opdateres; netværket er uændret (protokol 34).
