@@ -3,6 +3,18 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.43.1
+
+Spillet, serveren og centralen kan opdateres; netværket er uændret (protokol 34).
+
+- Spillet tilbyder nu en ny version i menuen, så snart en server kører den, også når den taler
+  en ny "protokol" med serverne. Før så man den først, når man prøvede at joine
+- Rettet: slettede man en karakter i menuen i præcis samme øjeblik, som en server hentede den,
+  kunne begge dele lykkes
+- Til serverejeren: én kommando opdaterer det hele, `zs-opdater` på centralen (finder selv den
+  nyeste version, opdaterer centralen og de servere, der mangler den, og følger med til de er
+  færdige)
+
 ## 0.43.0
 
 Både spillet og serveren skal opdateres (ændret netværk). Centralen opdateres først.
