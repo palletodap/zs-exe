@@ -3,6 +3,26 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.44.0
+
+Både spillet og serveren skal opdateres (ændret netværk, protokol 36). Centralen opdateres først
+(`zs-opdater` gør det hele).
+
+- Nyt kort: Højlandet, 5 × 5 km med bakker, skove, søer, åer, marker, veje, motorvej, jernbane
+  og fire lejre. Det spilles kun på servere, der er sat til kortet; de andre spiller Storbyen
+  som før
+- Feberholm er den første færdige by: sygehuset i midten, torvet med butikker, en hvidkalket
+  kirke med kirkegård, politi, supermarked, tankstation, lægehus, brandstation og hundredvis af
+  huse, man kan gå ind i (med møbler, døre og ruder)
+- Hver gade har sit eget præg: hovedgade, villavej, rækkehuskvarter, gammelt kvarter og
+  industri. Der er legeplads, børnehave, vandtårn og stadion, og scener som busbarrikader,
+  væltede lastbiler, udbrændte huse, en militær vejspærring og et evakueringssted
+- Det bedste loot ligger i midten (sygehuset, politiet og omkring torvet); i udkanten er det
+  mest mad, vand og bandager
+- Gadelygterne tænder om natten, og fortovene har kantsten
+- De andre byer og landsbyerne er enklere indtil videre
+- Serveren bestemmer kortet: spillet henter det rigtige kort, når man går ind på en server
+
 ## 0.43.3
 
 Både spillet og serveren skal opdateres (ændret netværk, protokol 35). Centralen opdateres først
