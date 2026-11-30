@@ -3,6 +3,29 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.43.3
+
+Både spillet og serveren skal opdateres (ændret netværk, protokol 35). Centralen opdateres først
+(`zs-opdater` gør det hele).
+
+- Vaulten i lejren ser ud som vaulten i hovedmenuen: din figur, gear, våben og lommer, tasken og
+  vægten til venstre og vaulten med filtre og Sortér til højre. Træk og slip, Ctrl+klik,
+  dobbeltklik og Shift+klik virker ens begge steder, og vinduet passer også med den største taske
+- Højreklik på en ting i tasken eller vaulten giver en menu: tag magasinet ud, tag på, læg i
+  vault/tasken, flyt et antal (og i spillet: brug og smid). Det virker også i hovedmenuen
+- Magasiner samles automatisk: når magasiner kommer i rygsækken eller vaulten, hældes skuddene
+  sammen i fulde magasiner (højst ét halvt tilbage; tomme smides væk). Den manuelle knap er væk.
+  Magasinet i våbnet røres ikke
+- Træk en ting ud af rygsæk- eller vaultvinduet for at smide den på jorden (Shift: vælg antal)
+- Snigskytteriflen er meget sjælden: ca. 1 ud af 100 våbenkasser, kun lidt mere om natten
+- Kikkerten stilles ikke længere med Page Up/Page Down. Snigskytteriflen og den lyddæmpede
+  snigskytteriffel er indskudt fast på 10 m, og stregerne under midten passer til afstanden: en
+  lang streg for hver 100 m og en kort for hver 50 m. Står målet 200 m væk, sættes 200 m-stregen
+  (den anden lange) på det
+- Den lyddæmpede snigskytteriffel larmer mindre (5 m i stedet for 12 m for zombierne)
+- Trekanten over dem i din gruppe kan nu ses gennem alle bygninger
+- F9 (fejlsøgning) tegner kuglens rigtige bue og viser, hvor meget den faldt
+
 ## 0.43.2
 
 Spillet skal opdateres; serveren kan (netværket er uændret, protokol 34).
