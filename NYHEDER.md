@@ -3,6 +3,13 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.44.1
+
+Kun spillet og serveren skal opdateres (samme protokol som 0.44.0).
+
+- Rettet: en server sat til Højlandet startede med Storbyen, og spillet kunne ikke hente
+  Højlandet. Det virkede kun, når spillet kørte fra kildekoden
+
 ## 0.44.0
 
 Både spillet og serveren skal opdateres (ændret netværk, protokol 36). Centralen opdateres først
