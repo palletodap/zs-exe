@@ -3,6 +3,23 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.45.0
+
+Spillet behøver ikke opdateres (netværket er uændret, protokol 36); centralen og serverne
+opdateres med `zs-opdater` (den sidste gang på den gamle måde, se nedenfor).
+
+- Adminpanelet på zsadmin.1hp.dk: oversigt (servere, versioner, backup, hvad der kræver
+  opmærksomhed), opdatering med ét klik med live fremgang, spillere (søg, filtrér på server,
+  spark, udeluk, roller) og loggen. Login med adgangskode, engangskode fra en app og
+  Cloudflare Turnstile; farlige handlinger kræver en ny engangskode
+- Alle udgivelser signeres nu (Ed25519). Centralen, root-hjælperen og opdateringsagenten på
+  hver spilserver tjekker selv signaturen, før noget installeres, og ingen af dem går tilbage
+  til en ældre version af sig selv
+- Sikrere drift: centralens tjenestebruger kan kun læse sin indstillingsfil og kun skrive i sin
+  egen mappe; backup og opdatering arbejder kun i mapper, som root ejer
+- Første gang: opdatér med `zs-opdater` som før; opret derefter din admin-bruger og
+  Turnstile-nøglerne som beskrevet i docs/CENTRAL_INSTALL.md (afsnit 9)
+
 ## 0.44.1
 
 Kun spillet og serveren skal opdateres (samme protokol som 0.44.0).
