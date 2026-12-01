@@ -3,6 +3,17 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.45.1
+
+Spillet og serverne opdateres med `zs-opdater` eller fra adminpanelet (samme protokol som 0.45.0).
+
+- Karabinen hedder nu M4 semi
+- Halvautomatiske våben (M4 semi og pistolerne) hober ikke længere rekyl op, når man trykker
+  hurtigt: sigtet falder til ro mellem skuddene. Før kunne det tiende hurtige skud med karabinen
+  lande over 5 m ved siden af på 50 m; nu holder serien sig inden for ca. 10 cm, når man sigter
+- M4 semi har mindre rekyl og spredning i en serie, og sigtekornet viser mere af rekylen, så man
+  kan se, hvor skuddene går
+
 ## 0.45.0
 
 Spillet behøver ikke opdateres (netværket er uændret, protokol 36); centralen og serverne
