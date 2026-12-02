@@ -3,6 +3,31 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.46.0
+
+Spillet skal opdateres (protokol 37: Højlandets kollision er ændret, så klient og server skal
+have samme kort); serverne opdateres med `zs-opdater` eller fra adminpanelet.
+
+Højlandet:
+
+- Byerne bruger nu kun husene fra prøvegaden (parcelhuse, villaer, rækkehuse, bondehuse, lukkede
+  attraphuse og tankstation, supermarked, politi, brandstation, lægehus). De gamle kassehuse
+  (småhuse, byhuse, butikker, boligblokke, værksteder, haller, skole, rådhus, børnehave) er
+  væk; værksteder og haller er blevet til gårdspladser med containere og værkstedsloot, og
+  boligblokkene til parkeringspladser
+- Husene har deres rigtige farver på afstand (mursten var blevet hvide)
+- Tankstation og supermarked i alle byer er prøvegadens, også indvendigt (ikke længere
+  "tildækkede biler" inde i supermarkedet)
+- Vejene ligger på jorden: zombier synker ikke længere ned i vejen, og fortovsklodserne i
+  kryds er væk. Glentevej i Gravå løber ikke længere ud i åen
+- Bakken i baggrunden hopper ikke længere op, når man bevæger sig
+- Første gang starter man et tilfældigt sted ude på kortet uden for byerne; dør man, starter
+  man ved det nærmeste startsted uden for byen (det næste, hvis man døde lige ved et), og dør
+  man i en lejr, starter man i lejren
+- Nye læhegn, træstammer med bark og årringe, et rigtigt væltet egetræ over vejen, pænere
+  skiltebagsider, blomster der toner ud på afstand
+- Lys om natten koster ikke længere ekstra (lamperne tændes og slukkes ikke, de skrues op og ned)
+
 ## 0.45.1
 
 Spillet og serverne opdateres med `zs-opdater` eller fra adminpanelet (samme protokol som 0.45.0).
