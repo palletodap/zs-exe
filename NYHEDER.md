@@ -3,6 +3,23 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.47.0
+
+Spillet skal opdateres (protokol 38). Opdatér centralen først (den får en ny tabel, som oprettes
+af sig selv), derefter serverne, fra adminpanelet eller med `zs-opdater`. Spillere på 0.46.0
+opdaterer denne ene gang med knappen i menuen; derefter sker det af sig selv.
+
+- Spillet opdaterer sig selv: ved start viser et lille vindue "Søger efter opdatering", og er
+  der en ny version, hentes den, kontrolleres mod den signerede kontrolsum, installeres, og
+  spillet starter igen. En version bliver krævet, når den første server kører den.
+  Adminpanelet viser den krævede version, og ejeren kan sætte den eller rulle den tilbage
+- Højlandet: alle prøvegadens huse står nu i fuld detalje, ude og inde, med møbler. Fuld
+  detalje vises inden for ca. 90 m og toner blødt over i den enkle udgave længere væk, uden
+  hak når man går gennem byerne
+- Kirken: dørene var spærret (lydhul og vindue), nu kan man gå ind ad begge
+- Rækkehusene: sofaen spærrede døren til stuen; loot ved sengen kan nu nås
+- Zombier finder gennem smalle døre og skærer ikke hjørner
+
 ## 0.46.0
 
 Spillet skal opdateres (protokol 37: Højlandets kollision er ændret, så klient og server skal
