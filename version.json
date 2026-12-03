@@ -1,6 +1,6 @@
 {
-	"version": "0.46.0",
-	"protocol": 37,
-	"windows_url": "https://github.com/palletodap/zs-exe/releases/download/v0.46.0/ZombieSurvival-windows.zip",
+	"version": "0.47.0",
+	"protocol": 38,
+	"windows_url": "https://github.com/palletodap/zs-exe/releases/download/v0.47.0/ZombieSurvival-windows.zip",
 	"notes": ""
 }
