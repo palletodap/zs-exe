@@ -3,6 +3,18 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.47.1
+
+Samme protokol som 0.47.0: spillet opdaterer sig selv, når serverne er opdateret.
+
+- Højlandet: huse er ikke længere halvt usynlige på afstand og forsvinder ikke, når man kommer
+  tæt på. Overgangen mellem fuld detalje og den enkle udgave dækker nu hele huset, og den enkle
+  udgave har tag, vinduer og facade og den rigtige højde
+- Tagudhæng er ikke længere gennemsigtige nedefra
+- Væltede træstammer vender rigtigt (man så ind i dem)
+- Ny gåtur-test (`tests/visual_walk.sh`), der tegner husene i alle byer fra mange afstande og
+  finder huller og forkerte sider før en udgivelse
+
 ## 0.47.0
 
 Spillet skal opdateres (protokol 38). Opdatér centralen først (den får en ny tabel, som oprettes
