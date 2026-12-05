@@ -3,6 +3,15 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.47.2
+
+Samme protokol som 0.47.0: spillet opdaterer sig selv, når serverne er opdateret.
+
+- Discord viser, at man spiller Zombie Survival, med spillets ikon: "I menuen", "Forbinder til
+  <server>" eller kort og server, om man er alene eller i gruppe, og hvor længe man har spillet.
+  Kun på Windows, og kun når Discord kører. Kan slås fra under Indstillinger ("Vis spillet i
+  Discord")
+
 ## 0.47.1
 
 Samme protokol som 0.47.0: spillet opdaterer sig selv, når serverne er opdateret.
