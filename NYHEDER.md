@@ -3,6 +3,26 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.48.1
+
+Spillet skal opdateres (protokol 40), fordi væltede stammer nu har kollision på serveren.
+Opdatér serverne fra adminpanelet eller med `zs-opdater`; spillet opdaterer sig selv derefter.
+
+- Læhegnene ude i naturen er nu løse buske (tjørn, slåen, hyld, hassel og rose) med huller
+  imellem, som man kan gå igennem, i stedet for en lukket grøn skal, der var hul indeni
+- Hækkene i byerne er tætte og klippede med blade på alle sider og ovenpå. Enderne er lukket
+  (før var der et hul ind i hækken), og man kan stadig ikke gå eller skyde igennem dem
+- Væltede stammer i skoven har fået mos, grenstumper og rigtige endeflader. De er solide for
+  spillere, zombier og kugler, og nogle er store nok til at give dækning liggende eller på hug.
+  Zombier spawner ikke længere inde i dem
+- Skyggerne på Lav er skarpere og flimrer ikke, når man bevæger sig. Lav er stadig billigst
+- Mindre hak, når man løber hurtigt: skov, græs og huse bygges nu i mindre bidder og delvis på
+  en anden processorkerne. F3-vinduet viser, hvad der gav det største hak
+- Skærmbilleder gemmes i baggrunden, så spillet ikke hakker
+- Rettet: mørke pletter på en gavl, plakater der flimrede i kioskvinduet, lys der slap ind
+  under lofter, kirkens tag og våbenhus, gravsten, hvide papirer på hylder, bussens ruder og
+  rust, en synlig grå kasse ved et væltet træ, et hul i et hækhjørne og flade gule blade
+
 ## 0.48.0
 
 Spillet skal opdateres (protokol 39), fordi kortets data er ændret. Opdatér serverne fra
