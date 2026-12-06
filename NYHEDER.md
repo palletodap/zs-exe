@@ -3,6 +3,32 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.48.0
+
+Spillet skal opdateres (protokol 39), fordi kortets data er ændret. Opdatér serverne fra
+adminpanelet eller med `zs-opdater`; spillet opdaterer sig selv derefter.
+
+- Nye grafikindstillinger under Indstillinger › Grafik: Grafikniveau (Lav, Mellem, Høj, Ultra
+  og Brugerdefineret), kantudjævning (FXAA, SMAA, TAA, MSAA), opskalering (FSR 1 og FSR 2 med
+  skarphed), skygger og skyggeafstand, global belysning, efterbehandling, tåge-kvalitet,
+  teksturer, detaljer og natur på afstand samt effekter. Næsten alt slår igennem med det samme.
+  Lav giver flest fps med et skarpt, klart billede; modeller og teksturer er i fuld kvalitet
+- Benchmark: en fast tur gennem Feberholm på ca. 30 sekunder, der viser gennemsnitlig fps, 1 %
+  low og frame time, så man kan sammenligne indstillinger
+- Fair for alle: ingen indstilling ændrer, hvor langt man ser spillere, zombier, huse og dækning.
+  Tågen er ens for alle, græs og krat i kampafstand er ens, og røg dækker lige meget
+- Husene skifter ikke længere til en tydeligt simplere udgave: på afstand bruges samme form med
+  enklere materialer, også gennem kikkerter og snigskyttens sigte ud til 600 m. Færre draw calls
+- Tagenes rygning og grater er nu ubrudte (ikke længere takkede trin), tagvinduer har ramme og
+  glas, og supermarkedet har fået murstensfacade, facadebånd og baldakin over indgangen
+- Hvide huse bliver ikke længere mørke på afstand, havernes buske forsvinder ikke ved skiftet,
+  og et vejskilt midt på kørebanen er fjernet
+- Spillets ikon på proceslinjen bliver det samme efter opdateringer, så et fastgjort ikon ikke
+  giver en ekstra knap. Fastgør spillet én gang igen efter denne opdatering (højreklik på
+  spillets knap, mens det kører, og vælg "Fastgør til proceslinjen")
+- Kortvisning: et værktøj i Godot-editoren, der viser kortet i 3D med koordinater som i spillet
+  (se `docs/KORTVISNING.md`)
+
 ## 0.47.2
 
 Samme protokol som 0.47.0: spillet opdaterer sig selv, når serverne er opdateret.
