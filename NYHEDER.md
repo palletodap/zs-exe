@@ -3,6 +3,17 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.48.2
+
+Serverne skal ikke opdateres (stadig protokol 40); spillet opdaterer sig selv.
+
+- Ny testtur til udviklingen: ejeren eller en admin skriver `/tur` i chatten, og spillet kører
+  en tur rundt på startkortet uden server. Den tager billeder og måler fps, hak, afstandsskift,
+  flimmer, materialer, svævende ting og om det, man ser, passer med det, man kan gemme sig bag.
+  Resultatet gemmes under Billeder/ZombieSurvival/testtur og kan sendes til den centrale
+  tjeneste. Kan afgrænses, fx `/tur K10`. Se `docs/TESTTUR.md`
+- Adminpanelet har fået en fane med indsendte testture
+
 ## 0.48.1
 
 Spillet skal opdateres (protokol 40), fordi væltede stammer nu har kollision på serveren.
