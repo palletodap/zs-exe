@@ -3,6 +3,14 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.48.3
+
+Serverne skal ikke opdateres (stadig protokol 40); spillet opdaterer sig selv.
+
+- Testturen (`/tur`) åbner altid i et almindeligt vindue på 1600x900, også når spillet står
+  til fuld skærm, så den kan køre på en anden skærm imens. Bliver vinduet minimeret, holder
+  turen pause, til det vises igen
+
 ## 0.48.2
 
 Serverne skal ikke opdateres (stadig protokol 40); spillet opdaterer sig selv.
