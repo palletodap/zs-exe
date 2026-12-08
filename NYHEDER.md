@@ -3,6 +3,14 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.48.4
+
+Serverne skal ikke opdateres (stadig protokol 40); spillet opdaterer sig selv.
+
+- Rettet: testturen åbnede mange vinduer på én gang på Windows, fordi vagten troede, turen var
+  gået ned, og startede den igen. Nu genstartes den kun efter et rigtigt nedbrud, og der kan
+  kun køre én tur ad gangen
+
 ## 0.48.3
 
 Serverne skal ikke opdateres (stadig protokol 40); spillet opdaterer sig selv.
