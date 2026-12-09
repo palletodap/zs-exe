@@ -3,6 +3,22 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.49.0
+
+Spillet skal opdateres (protokol 41), fordi hækkenes kollision er ændret på serveren.
+Opdatér serverne fra adminpanelet eller med `zs-opdater`; spillet opdaterer sig selv derefter.
+
+- Inden for 150 m skifter intet udseende længere: huse, havemure, stakitter, hække og bilvrag
+  vises i fuld udgave ud til mindst 150 m på alle grafikniveauer (før skiftede husene allerede
+  ved 57 m på Lav og 76 m på Mellem). Grafikniveauet ændrer ikke længere, hvor langt man ser dem
+- Havemure, stakitter, hække og bilvrag forsvinder ikke længere på afstand: længere ude vises en
+  enkel udgave med samme højde og omrids, så det, man kan gemme sig bag, også kan ses
+- Indretningen i husene forsvinder ikke længere, når man står tæt på huset
+- Hækkenes kollision går nu helt ud i enderne, så man ikke kan gå eller skyde igennem det
+  sidste stykke af en hæk
+- Testturen forventer nu 150 m-reglen og melder fejl, hvis den brydes. Den måler også, hvor
+  meget af tiden vinduet var aktivt, og gemmer ikke længere tomme billeder
+
 ## 0.48.4
 
 Serverne skal ikke opdateres (stadig protokol 40); spillet opdaterer sig selv.
