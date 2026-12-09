@@ -3,6 +3,19 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.49.1
+
+Serverne skal ikke opdateres (stadig protokol 41); spillet opdaterer sig selv.
+
+- Mindre flimmer: flader, der lå oven i hinanden på gavle, vindueskanter, butiksfacader,
+  gesimser, springvandet og ved kirken, er skilt ad
+- Gavle og tagflader på de almindelige huse har fået tagmateriale i stedet for mursten og puds
+- Den udbrændte ruin ved Lille Torv 7 er lavet om: kun selve huset er brændt (før svævede en
+  gavl og en tagplade ude over haven), murene er sodede, og på afstand ses en udbrændt kasse
+- Kirken, brandstationen og torvet har ikke længere flader, man kan se igennem
+- Husene tegnes i færre dele, uden at de ser anderledes ud
+- Bilvrag har fået en enkel udgave med samme omrids længere ude end 150 m
+
 ## 0.49.0
 
 Spillet skal opdateres (protokol 41), fordi hækkenes kollision er ændret på serveren.
