@@ -3,6 +3,24 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.0
+
+**Serverne skal opdateres** (protokol 42); spillet opdaterer sig selv.
+
+- Teleport for admins og ejeren: `/tp spiller1 spiller2` flytter spiller1 hen til spiller2,
+  og Tab i chatten udfylder navne på spillere, der er online (flere tryk skifter mellem dem,
+  der passer). På kortet (M): højreklik → "Teleport hertil"
+- Gadelys og lys ved husene tænder og slukker ikke længere alt efter, hvor man står:
+  de nærmeste lamper er rigtige lys, og alle andre vises som et enklere skær på jorden
+- Man kan igen trække en ting ud af rygsækken og slippe den uden for vinduet for at smide den
+- Vragene er nu faste præcis dér, hvor de er tegnet: man kan stå tæt ind til motorhjelmen,
+  under kanten og ved åbne døre, og kugler går gennem knuste ruder
+- Gravstenene og digets top ved kirken er faste dér, hvor de er tegnet
+- Testturen: filen til udvikleren deles i dele på højst 25 MB
+  (send_til_udvikler_…_del1af4.zip osv.), så de kan sendes i chatten én ad gangen;
+  del 1 har rapporten og oversigten. Kameraet havner ikke længere inde i vrag og huse,
+  og et hak, når vinduet skifter fokus, regnes ikke som fejl
+
 ## 0.49.2
 
 Serverne skal ikke opdateres (stadig protokol 41); spillet opdaterer sig selv.
