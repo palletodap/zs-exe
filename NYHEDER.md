@@ -3,6 +3,20 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.49.2
+
+Serverne skal ikke opdateres (stadig protokol 41); spillet opdaterer sig selv.
+
+- Intet hak lige efter genstart, første opstigning eller når serveren retter ens position
+  (fysikken tjekkede før hele strækningen fra det gamle sted til det nye)
+- Shaderne varmes op under indlæsningen, så det ikke hakker første gang man ser fx ruinen,
+  træstammer eller sandsække
+- Kanten langs gangene inde på grundene kan ikke længere ses igennem bagfra
+- Testturen: pakken til udvikleren er nu én lille fil (send_til_udvikler_….zip, ca. 150-200 MB
+  for en hel tur) med små billeder af alle stop og store billeder kun af de værste fejl
+- Testturen melder ikke længere kendte falske fejl (hvide flader, flader man ser igennem ved
+  silhuetkanter), og "/tur fejl" springer dem over
+
 ## 0.49.1
 
 Serverne skal ikke opdateres (stadig protokol 41); spillet opdaterer sig selv.
