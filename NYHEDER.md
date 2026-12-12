@@ -3,6 +3,15 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.1
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Om natten: lygternes skær på afstand gav firkantede klumper i kanterne og lyste trækroner
+  og tage op som flade grå silhuetter, så man ikke kunne se noget i det fjerne. Nu lyser det
+  kun gader, mure og det, der står under lygterne, og kanterne er glatte
+- Ingen lyse kasser på himlen ved lygterne
+
 ## 0.50.0
 
 **Serverne skal opdateres** (protokol 42); spillet opdaterer sig selv.
