@@ -3,6 +3,16 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.2
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Ingen store hak (op til 100 ms) når mange zombier dukker op på én gang, fx efter en
+  teleport, ind i en by eller med kikkertsigte: de nye zombier vises nu over flere billeder,
+  de nærmeste først, i stedet for alle i samme billede
+- Zombiens figur indlæses under indlæsningen, så den første zombie ikke giver et hak
+- Ydelsesvisningen (F3): "fysik" omfatter også beskederne fra serveren
+
 ## 0.50.1
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
