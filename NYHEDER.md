@@ -3,6 +3,15 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.3
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Ingen store hak (op til 110 ms) i det første halve minut efter, at det bliver dag eller nat:
+  loot-stederne trækkes om, og de nye ting på jorden vises nu over flere billeder, de
+  nærmeste først, og hver slags ting bygges kun én gang
+- Husene blinker ikke længere, når man zoomer ind med et våben eller en kikkert
+
 ## 0.50.2
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
