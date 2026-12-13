@@ -3,6 +3,21 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.4
+
+Serverne behøver ikke opdateres (stadig protokol 42), men bør, så vandtårnets nye kollision
+også gælder dér; spillet opdaterer sig selv.
+
+- Klar udsigt om dagen: disen var så tæt, at byen blev mælkehvid 150-200 m ude. Nu er det
+  klart tæt på, og det fjerne land glider jævnt over i himlen
+- Man kan se længere: bakker, skov og horisonten ses ud til 1,5 km (før 620 m). Bakker lige
+  bag den gamle grænse blev skåret over og stod som grå, snoede bånd på himlen, der skiftede
+  form, når man drejede. Andre spillere ses som før højst 620 m væk, ens for alle
+- Vandtårnet har fået sin runde beholder: før var det to hvide kasser (et "T" på himlen,
+  som lyste op i måneskinnet)
+- Zombierne bevæger sig jævnere på afstand og gennem kikkertsigtet (før hakkede de i få
+  billeder i sekundet, allerede fra 45 m)
+
 ## 0.50.3
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
