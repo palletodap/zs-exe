@@ -3,6 +3,34 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.0
+
+**Serverne skal opdateres** (protokol 43), fordi skaden regnes på en ny måde på serveren. Opdatér
+serverne fra adminpanelet eller med `zs-opdater`; spillet opdaterer sig selv derefter.
+
+- Skaden følger nu kuglens fart: en kugle, der har mistet fart til luftmodstanden, gør mindre
+  skade og falder samtidig mere. Skadefald og kuglefald kommer altså af det samme. Før var
+  skadefaldet en fast kurve for sig
+- Alle kugler flyver højst 1000 m, ens for alle våben. Før stoppede M4 og automatriflen midt i
+  luften ved 200 m (og den lyddæmpede snigskytteriffel ved 400 m)
+- Alle skydevåben er indskudt på 0 m: løbet peger lige ud ad sigtet, så kuglen aldrig går over
+  sigtet. Tæt på rammer man, hvor man sigter (hovedet for at ramme hovedet), og jo længere væk,
+  jo mere skal man holde over. Før var M4 og automatriflen indskudt på 100 m, så kuglen lå
+  over sigtet de første 100 m
+- Skade pr. skud (krop/hoved) på 25 / 100 / 200 / 400 m:
+  - Pistol: 18/36, 7/14, 2/4, –
+  - Lyddæmpet pistol: 14/28, 5/10, 1/2, –
+  - M4 semi: 24/48, 20/40, 16/32, 9/18
+  - Automatriffel: 19/38, 13/26, 8/16, 3/6
+  - Snigskytteriffel: 89/222, 87/218, 84/210, 79/198
+  - Lyddæmpet snigskytteriffel: 59/130, 56/123, 53/117, 47/103
+- M4 holder nu sin skade bedst af riflerne; automatriflen vinder tæt på med sin skudtakt
+- Pistolerne gør mere skade på 25-50 m end før (før 7 skade allerede ved 50 m)
+- Et hovedskud dræber en almindelig zombie med det samme, så længe kuglen har mindst halvdelen
+  af sin energi: pistolen ca. 60 m, automatriflen ca. 130 m, M4 ca. 270 m, snigskytterifferne
+  hele vejen ud
+- Med kikkertvåben fremme ser man stadig zombier ud til 600 m
+
 ## 0.50.11
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
