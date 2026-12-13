@@ -3,6 +3,18 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.8
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Byerne på afstand: containere, lastbiler, stationen, kiosker, læskure, bænke, sandsække og
+  det andet, der står ude i byen, ses nu også, når byen skifter til sin forenklede udgave
+  (før forsvandt det hele ca. 180-400 m ude). Langt ude er de simple kasser i tingens farve
+- Det, man kan gemme sig bag ved de store bygninger (fx bilen under halvtaget og tønderne ved
+  brandstationen og tankstationen), forsvinder ikke længere ca. 195 m ude
+- Havens buske og de store modeller ved husene er med i husenes forenklede udgave (før væk
+  195 m ude)
+
 ## 0.50.7
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
