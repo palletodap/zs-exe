@@ -3,6 +3,20 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.10
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Det væltede træ på vejen forsvinder ikke længere på afstand (før toner det ud fra ca. 130 m
+  og var helt væk 160 m ude)
+- Småting ved de store bygninger (fx kirkens rosetvindue) ses så langt, de kan ses (før væk
+  ca. 125 m ude)
+- Husenes forenklede udgave har nu vinduer: ruderne blev før lagt ind i muren, så husene stod
+  glatte på afstand, og vinduerne "dukkede op", når man zoomede ind. Skraldespande og
+  postkasser foran husene er også med (før væk, når den forenklede udgave tog over)
+- Om natten får gadelygternes skær på afstand overfladens egen farve (asfalt, græs, mure,
+  blade) i stedet for samme lysegrå over det hele
+
 ## 0.50.9
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
