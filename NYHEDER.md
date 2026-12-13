@@ -3,6 +3,14 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.6
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Det, man kan gemme sig bag, forsvinder ikke længere på afstand: de væltede træstammer i
+  skoven og på vejene ses nu lige så langt som træerne (før væk 260 m ude), lygtepælene ud
+  til 1 km (før 420 m) og småting langs vejene ud til 700 m (før 380 m)
+
 ## 0.50.5
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
