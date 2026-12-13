@@ -3,6 +3,13 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.9
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Buskene i krattet, på engene og ved vandet ses nu hele vejen ud (før væk 90-180 m ude
+  efter "Natur på afstand"). Langt ude er de simple billeder, der står samme sted som buskene
+
 ## 0.50.8
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
