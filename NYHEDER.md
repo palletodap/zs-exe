@@ -3,6 +3,18 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.11
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Med kikkert skifter træer og læhegn til deres forenklede udgave tilsvarende længere ude (op
+  til 3 gange, dvs. 390 m), ligesom husene. Før skete skiftet altid 130 m ude, og i kikkerten
+  så træerne midt i overgangen halvt gennemsigtige og prikkede ud (også deres skygge)
+- Skraldeposer, spande og andre småting foran husene forsvinder ikke længere på afstand uden
+  kikkert (før væk ca. 76 m ude). De står med huset og er med i husets forenklede udgave
+- Fejlsøgningens kuglebane (F9) har ikke længere et knæk de første meter: stregen startede
+  6 cm under øjet og hoppede op til banen ca. 7 m ude. Selve kuglerne er uændrede
+
 ## 0.50.10
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
