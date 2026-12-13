@@ -3,6 +3,18 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.5
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Husene blinker ikke længere, når man zoomer ind med et våben: husenes afstandsudgave holdt
+  op med at tegne med det samme, mens det nære hus først kom med over de næste billeder
+- Træerne skifter blødt mellem den nære og den fjerne udgave (toner over 14 m) i stedet for
+  at hvert træ og dets skygge skifter på én gang, når man kommer tættere på
+- Ingen hvide prikker i græsset (dag og nat): græsset ude mod kanten forsvinder nu tot for tot
+  i stedet for at skrumpe til små lyse spidser
+- Om natten beholder de enkle huse deres farver (svagt) i stedet for at blive ensfarvet grå
+
 ## 0.50.4
 
 Serverne behøver ikke opdateres (stadig protokol 42), men bør, så vandtårnets nye kollision
