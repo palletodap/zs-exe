@@ -3,6 +3,21 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.50.7
+
+Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
+
+- Ny regel for hele kortet: alt, der kan ses, bliver tegnet. Langt ude må det godt være
+  simplere, men det forsvinder ikke (kun bag huse og lignende må det mangle)
+- Skovene ses hele vejen ud til horisonten (1,5 km): før stoppede træerne 660-1000 m ude, så
+  bakkerne langt væk stod nøgne. Uden for den nære rækkevidde tegnes træer og læhegn nu som
+  simple billeder, der toner blødt over
+- De store sten ses hele vejen (før væk 900 m ude)
+- Vejskiltenes plader ses lige så langt som stolperne (700 m, før 340 m), og jernbanens
+  sveller lige så langt som skinnerne (før 240 m)
+- Tønder, el-skabe, generatorer og andre mellemstore ting, man kan gemme sig bag, ses så
+  langt, de kan ses (før væk 110 m ude)
+
 ## 0.50.6
 
 Serverne skal ikke opdateres (stadig protokol 42); spillet opdaterer sig selv.
