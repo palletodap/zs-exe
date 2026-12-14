@@ -3,6 +3,15 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.1
+
+Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
+
+- Færre fps-fald ved solopgang og solnedgang: sollyset (og månelyset) holdes nu mindst ca. 27°
+  over horisonten i stedet for 11°. Med lyset så lavt skulle skyggerne af alt helt ude mod
+  horisonten tegnes, og det kostede op mod 800 tegnekald og 2-3 ms mere pr. billede end midt på
+  dagen. Skyggerne om morgenen og aftenen er lidt kortere end før
+
 ## 0.51.0
 
 **Serverne skal opdateres** (protokol 43), fordi skaden regnes på en ny måde på serveren. Opdatér
