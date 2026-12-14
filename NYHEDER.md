@@ -3,6 +3,15 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.2
+
+Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
+
+- Hurtigere skygger i byerne: byens faste dele (mure, hegn, vrag, skure osv.) kastede før skygge
+  med én flade pr. materiale – omkring 190 ekstra tegnekald i hvert af solens skyggekort, når man
+  står i byen. Nu kaster de skygge med én samlet flade pr. felt. Skyggerne ser ens ud, men
+  udsigten over byen koster ca. 12 % færre tegnekald.
+
 ## 0.51.1
 
 Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
