@@ -3,6 +3,17 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.3
+
+Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
+
+- Hurtigere nætter: månelyset er svagt, og dets skygger er bløde, så om natten bruger
+  skyggerne 2 afstandstrin i stedet for 4 (samme skyggeafstand, intet forsvinder). Udsigten over
+  byen om natten koster ca. 9 % færre tegnekald og 20 % færre trekanter.
+- Pænere måne: skiven har nu mørkere "have", fint kraterkorn og en let mørkere rand, og den har
+  et blødt, blåligt skær omkring sig.
+- Solen har et svagt, varmt skær omkring sig om dagen, og selve skiven lyser lidt kraftigere.
+
 ## 0.51.2
 
 Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
