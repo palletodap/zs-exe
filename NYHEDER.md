@@ -3,6 +3,17 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.4
+
+Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
+
+- Billigere skygger fra gadelygter og hække, uden at de ser anderledes ud:
+  - Lygterne kaster skygge med en forenklet udgave (512 i stedet for 1248 trekanter; under 3 cm
+    forskel), samlet i mindre felter, så de nære skyggekort kun får de nærmeste lygter med.
+  - Hækkenes blade kaster skygge fra mindre felter (64 m i stedet for 256 m).
+  - Skyggekasterne inden for 150 m i byen: 2,5 mio. -> 1,85 mio. trekanter. Udsigten over byen
+    koster nu i alt ca. 14 % færre trekanter end før 0.51.2.
+
 ## 0.51.3
 
 Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
