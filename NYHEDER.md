@@ -3,6 +3,19 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.6
+
+**Serverne skal opdateres** (stadig protokol 43; kirkevinduernes kollision er ændret). Spillet
+opdaterer sig selv.
+
+- Kirken:
+  - Rigtige rundbuede vinduer i skib og kor: hullet går nu op i buen, og muren
+    rundt om buen har samme kollision, som den ser ud. Før sad der en sort, hel cirkel midt
+    over vinduets overkant, som dækkede den øverste del af det åbne vindue.
+  - Ingen røde streger i tårnets hvide kamtakker: teglafdækningen lå hen over hele trinet og stak
+    3 cm ud af næste trins sider. Nu ligger den kun på trinenes frie top.
+  - Glat hvid kalk på murene i stedet for den plettede puds, der på afstand lignede snavset beton.
+
 ## 0.51.5
 
 Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
