@@ -3,6 +3,14 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.5
+
+Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
+
+- Skyggekanterne står stille: lyset fulgte solen hvert eneste billede, og selv den mindste
+  drejning lagde alle skyggekanter om, så de flimrede ("kogte") langs kanten. Nu følger skyggerne
+  solen i små trin (ca. hvert sekund, under 1 cm ad gangen tæt på).
+
 ## 0.51.4
 
 Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
