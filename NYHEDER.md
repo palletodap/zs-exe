@@ -3,6 +3,14 @@
 Hvad der er lavet i hver version. Afsnittet for en version bliver automatisk til beskrivelsen
 af udgivelsen i `palletodap/zs-exe`. Skriv et nyt afsnit øverst, hver gang versionsnummeret hæves.
 
+## 0.51.7
+
+Serverne skal ikke opdateres (stadig protokol 43); spillet opdaterer sig selv.
+
+- Kirketårnets tag går ikke længere ud gennem de hvide kamtakkede gavle: trinene dækker nu
+  tagets ende helt (med tagets tykkelse), det nederste trin går ud til murens yderside, og det
+  øverste skjuler rygningen. Den hvide streg over tagfoden på tårnets langsider er også væk.
+
 ## 0.51.6
 
 **Serverne skal opdateres** (stadig protokol 43; kirkevinduernes kollision er ændret). Spillet
